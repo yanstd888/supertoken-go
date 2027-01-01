@@ -26,7 +26,7 @@ const EnvAPIKey = "SUPERTOKEN_API_KEY"
 
 // ExampleModel is one model ID from the SUPERTOKEN catalog, shown in the
 // README example. See https://supertoken.id for the current catalog.
-const ExampleModel = "st/GLM-5.3-Flash"
+const ExampleModel = "supertoken/glm-5.3-flash"
 
 // ErrMissingAPIKey is returned by NewClientFromEnv when SUPERTOKEN_API_KEY is unset.
 var ErrMissingAPIKey = errors.New("supertoken: SUPERTOKEN_API_KEY is not set")

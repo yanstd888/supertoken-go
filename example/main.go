@@ -17,7 +17,7 @@ func main() {
 		log.Fatal(err)
 	}
 	resp, err := client.Chat.Completions.New(context.Background(), openai.ChatCompletionNewParams{
-		Model:    supertoken.ExampleModel, // e.g. st/GLM-5.3-Flash
+		Model:    supertoken.ExampleModel, // e.g. supertoken/glm-5.3-flash
 		Messages: []openai.ChatCompletionMessageParamUnion{openai.UserMessage("Hello!")},
 	})
 	if err != nil {
